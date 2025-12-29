@@ -1,8 +1,11 @@
+import { Link } from "react-router";
+
+
 import './Card.css';
 
-export const Card = ({title, price, address, date, img}) => {
+export const Card = ({id, title, price, address, date, img}) => {
   return (
-    <a href="#!" className="card">
+    <Link to={`/product/${id}`} className="card">
       <div className="card--img">
         <img src={img} alt="card-image" />
       </div>
@@ -14,6 +17,6 @@ export const Card = ({title, price, address, date, img}) => {
         </span>
         <span className="card--desc">{date}</span>
       </div>
-    </a>
+    </Link>
   );
 };

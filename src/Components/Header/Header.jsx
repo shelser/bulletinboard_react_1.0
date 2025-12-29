@@ -1,3 +1,4 @@
+import { Link } from 'react-router';
 import './Header.css'
 
 export const Header = () => {
@@ -5,14 +6,14 @@ export const Header = () => {
     <header className="header">
       <div className="container">
         <div className="header-box">
-          <a href="#!" className="header-logo">
+          <Link to={'/'} className="header-logo">
             <img
               src="/image/logo.svg"
               alt="logo: abito"
               className="logo-image"
             />
             <span>Abito</span>
-          </a>
+          </Link>
           <div className="header-control">
             <button className="btn btn-outline">Вход и регистрация</button>
             <button className="btn btn-primary">Подать объявление</button>
